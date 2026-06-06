@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* professional, subtle light palette */
+  --bg: #f6f8fb;
+  --panel: #ffffff;
+  --ink: #1e293b;        /* slate-800 */
+  --ink-soft: #334155;   /* slate-700 */
+  --muted: #64748b;      /* slate-500 */
+  --line: #e7ebf0;       /* hairline borders */
+  --line-strong: #d8dee7;
+
+  --accent: #4f46e5;     /* indigo-600 */
+  --accent-d: #4338ca;
+  --accent-soft: #eef2ff;
+  --teal: #0d9488;
+  --sky: #0ea5e9;
+
+  --ok-bg: #ecfdf5;  --ok-fg: #047857;
+  --warn-bg: #fffbeb; --warn-fg: #b45309;
+  --info-bg: #eff6ff; --info-fg: #1d4ed8;
+  --red-bg: #fef2f2;  --red-fg: #b91c1c;
+  --gray-bg: #f1f5f9; --gray-fg: #475569;
+
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06);
+  --shadow: 0 1px 3px rgba(16, 24, 40, 0.08), 0 1px 2px rgba(16, 24, 40, 0.05);
+  --shadow-md: 0 4px 16px rgba(16, 24, 40, 0.08);
+  --radius: 12px;
+
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  color: var(--ink);
+  background-color: var(--bg);
+}
+
+a {
+  color: var(--accent);
+}
+
+code {
+  background: var(--accent-soft);
+  color: var(--accent-d);
+  padding: 1px 6px;
+  border-radius: 5px;
+  font-size: 0.85em;
+  font-family: 'SFMono-Regular', Consolas, monospace;
+}
+
+::selection {
+  background: var(--accent-soft);
+}
